@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+data/images/*
+data/test_images/*
+!data/raw_images/.gitkeep
+
+checkpoints/*.pth
+checkpoints/*.pt
+
+venv/
+.venv/
+.idea/
+.vscode/
